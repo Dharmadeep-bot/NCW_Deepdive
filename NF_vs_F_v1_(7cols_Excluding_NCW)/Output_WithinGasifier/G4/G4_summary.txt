@@ -1,0 +1,15 @@
+Gasifier G4 — Within-Gasifier F vs NF Summary
+============================================================
+F runs : ['g4r26_7_cols.csv']
+NF runs: ['g4r24_7_cols.csv', 'g4r25_7_cols.csv']
+Total pairs: 2
+
+Sensor              Sig/Pairs  Avg shift  Avg end shift   Verdict
+-----------------------------------------------------------------
+SlurryFlow         2/       2      0.333σ          1.750σ   〰  MARGINAL
+SlurryPDI          2/       2      0.292σ          1.292σ   〰  MARGINAL
+OxygenPDI          2/       2      0.276σ          1.330σ   〰  MARGINAL
+Temperature        2/       2      0.197σ          0.084σ   〰  MARGINAL
+OxygenSetpoint     2/       2      0.097σ          1.196σ   〰  MARGINAL
+OxygenFlow         2/       2      0.086σ          1.070σ   〰  MARGINAL
+SlurryPressure     2/       2      0.074σ          0.485σ   〰  MARGINAL

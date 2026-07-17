@@ -1,0 +1,21 @@
+gasifier,f_file,nf_file,keyword,sensor,verdict,f_mean,nf_mean,f_std,nf_std,mean_shift_sigma,end_window_shift_sigma,end_amplifies,bulk_ks_stat,bulk_ks_pval,bulk_significant,end_ks_stat,end_ks_pval,end_significant
+G4,G4_R26_combined_1min_agg,G4_R24_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_ASide,Flow_A,〰  MARGINAL,10.4974,10.456,0.2582,0.0359,0.2819,0.9295,True,0.3498,0.0,True,1.0,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R24_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_BSide,Flow_B,〰  MARGINAL,11.2062,11.1068,0.5106,0.0267,0.3698,2.441,True,0.6365,0.0,True,0.9994,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R24_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_ASide,Temp_A,⚠  WEAK SIGNAL,28.8593,34.6932,2.2375,1.628,3.0184,2.5854,False,0.8626,0.0,True,1.0,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R24_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_BSide,Temp_B,⚠  WEAK SIGNAL,30.2601,36.0257,2.161,1.5261,3.1274,2.8423,False,0.8784,0.0,True,0.9983,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R24_combined_1min_agg,SlurrySPMMagFlow,SPM,〰  MARGINAL,59.2509,57.1043,5.5938,3.2517,0.4854,1.6484,True,0.5346,0.0,True,0.9145,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R25_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_ASide,Flow_A,⚠  WEAK SIGNAL,10.4974,10.6011,0.2582,0.0597,0.6522,0.0471,False,0.5466,0.0,True,0.8769,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R25_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_BSide,Flow_B,〰  MARGINAL,11.2062,11.1146,0.5106,0.3598,0.2104,1.142,True,0.4605,0.0,True,0.9994,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R25_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_ASide,Temp_A,⚠  WEAK SIGNAL,28.8593,34.9836,2.2375,0.967,3.8223,1.2396,False,0.9489,0.0,True,0.6868,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R25_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_BSide,Temp_B,⚠  WEAK SIGNAL,30.2601,35.9365,2.161,1.0645,3.5197,1.1388,False,0.9352,0.0,True,0.6467,0.0,True
+G4,G4_R26_combined_1min_agg,G4_R25_combined_1min_agg,SlurrySPMMagFlow,SPM,〰  MARGINAL,59.2509,59.8748,5.5938,4.1,0.1287,1.6833,True,0.1754,0.0,True,0.9919,0.0,True
+G5,G5_R19_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_ASide,Flow_A,〰  MARGINAL,11.8929,12.4685,2.7309,0.2694,0.3837,0.116,False,0.5195,0.0,True,0.9999,0.0,True
+G5,G5_R19_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_BSide,Flow_B,⚠  WEAK SIGNAL,10.6907,10.4658,0.5218,0.2153,0.6102,0.0281,False,0.8697,0.0,True,0.7409,0.0,True
+G5,G5_R19_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_ASide,Temp_A,〰  MARGINAL,39.0786,38.6649,2.3243,1.606,0.2105,2.3436,True,0.3051,0.0,True,0.9816,0.0,True
+G5,G5_R19_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_BSide,Temp_B,⚠  WEAK SIGNAL,40.1719,41.5319,1.9751,2.0004,0.6842,3.4537,True,0.273,0.0,True,1.0,0.0,True
+G5,G5_R19_combined_1min_agg,G5_R20_combined_1min_agg,SlurrySPMMagFlow,SPM,⚠  WEAK SIGNAL,58.9186,62.1553,5.445,1.7644,0.8979,0.7564,False,0.6207,0.0,True,0.9828,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_ASide,Flow_A,〰  MARGINAL,12.4067,12.4685,0.3325,0.2694,0.2053,1.3585,True,0.431,0.0,True,1.0,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_BSide,Flow_B,〰  MARGINAL,10.4031,10.4658,0.0498,0.2153,0.4723,1.8561,True,0.7499,0.0,True,1.0,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_ASide,Temp_A,⚠  WEAK SIGNAL,42.4419,38.6649,1.1274,1.606,2.7635,0.9726,False,0.8892,0.0,True,0.7216,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_BSide,Temp_B,⚠  WEAK SIGNAL,52.4771,41.5319,0.9688,2.0004,7.3724,5.4259,False,1.0,0.0,True,1.0,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,SlurrySPMMagFlow,SPM,⚠  WEAK SIGNAL,57.4479,62.1553,6.0919,1.7644,1.1984,0.0563,False,0.6634,0.0,True,0.6419,0.0,True

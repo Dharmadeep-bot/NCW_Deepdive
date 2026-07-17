@@ -1,0 +1,15 @@
+Gasifier G5 — Within-Gasifier F vs NF Summary
+============================================================
+F runs : ['g5r19_7_cols.csv', 'g5r21_7_cols.csv']
+NF runs: ['g5r20_7_cols.csv']
+Total pairs: 2
+
+Sensor              Sig/Pairs  Avg shift  Avg end shift   Verdict
+-----------------------------------------------------------------
+Temperature        2/       2      2.941σ          3.887σ   ✅ STRONG
+SlurryFlow         2/       2      1.929σ          1.013σ   ✅ STRONG
+OxygenSetpoint     2/       2      1.916σ          1.234σ   ✅ STRONG
+OxygenFlow         2/       2      1.903σ          1.225σ   ✅ STRONG
+OxygenPDI          2/       2      1.629σ          0.742σ   ✅ STRONG
+SlurryPDI          2/       2      1.557σ          0.546σ   ✅ STRONG
+SlurryPressure     2/       2      1.534σ          0.536σ   ✅ STRONG

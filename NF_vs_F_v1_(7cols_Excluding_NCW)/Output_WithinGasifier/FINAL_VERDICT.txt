@@ -1,0 +1,30 @@
+FINAL VERDICT — Within-Gasifier F vs NF Comparison
+=================================================================
+Generated : 2026-07-17 17:22
+Gasifiers : ['G1', 'G4', 'G5']
+Total pairs: 6
+
+NOTE: This is within-gasifier only — operating range differences
+      between gasifiers are eliminated. Signals here are real.
+
+Sensor              Sig/Pairs  Avg shift  Avg end shift   Avg KS_p   Verdict
+-------------------------------------------------------------------------------------
+SlurryFlow         6/       6      9.034σ          9.018σ     0.0000   ✅ CONSISTENT SIGNAL
+OxygenSetpoint     6/       6      4.535σ          4.597σ     0.0000   ✅ CONSISTENT SIGNAL
+OxygenFlow         6/       6      4.454σ          4.483σ     0.0000   ✅ CONSISTENT SIGNAL
+OxygenPDI          6/       6      2.056σ          2.049σ     0.0000   ✅ CONSISTENT SIGNAL
+SlurryPressure     6/       6      1.952σ          1.609σ     0.0000   ✅ CONSISTENT SIGNAL
+SlurryPDI          6/       6      1.657σ          1.572σ     0.0000   ✅ CONSISTENT SIGNAL
+Temperature        6/       6      1.119σ          1.339σ     0.0000   ✅ CONSISTENT SIGNAL
+
+═════════════════════════════════════════════════════════════════
+CONCLUSION:
+═════════════════════════════════════════════════════════════════
+✅ REAL FAILURE SIGNATURES EXIST in the within-gasifier comparison.
+   These patterns are NOT just operating-range differences between
+   gasifiers — they are genuine failure vs normal behaviour.
+
+   Sensors with CONSISTENT SIGNAL are strong candidates to:
+   → Add to FBF feature set
+   → Use as early warning indicators
+   → Present to Reliance as validated failure signals

@@ -1,0 +1,6 @@
+gasifier,f_file,nf_file,keyword,sensor,verdict,f_mean,nf_mean,f_std,nf_std,mean_shift_sigma,end_window_shift_sigma,end_amplifies,bulk_ks_stat,bulk_ks_pval,bulk_significant,end_ks_stat,end_ks_pval,end_significant
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_ASide,Flow_A,〰  MARGINAL,12.4067,12.4685,0.3325,0.2694,0.2053,1.3585,True,0.431,0.0,True,1.0,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlineflow_kgperh_BSide,Flow_B,〰  MARGINAL,10.4031,10.4658,0.0498,0.2153,0.4723,1.8561,True,0.7499,0.0,True,1.0,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_ASide,Temp_A,⚠  WEAK SIGNAL,42.4419,38.6649,1.1274,1.606,2.7635,0.9726,False,0.8892,0.0,True,0.7216,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,1ststagemixerNCWreturnlinetemperature_oc_BSide,Temp_B,⚠  WEAK SIGNAL,52.4771,41.5319,0.9688,2.0004,7.3724,5.4259,False,1.0,0.0,True,1.0,0.0,True
+G5,G5_R21_combined_1min_agg,G5_R20_combined_1min_agg,SlurrySPMMagFlow,SPM,⚠  WEAK SIGNAL,57.4479,62.1553,6.0919,1.7644,1.1984,0.0563,False,0.6634,0.0,True,0.6419,0.0,True

@@ -1,0 +1,2 @@
+gasifier,f_file,nf_file,keyword,sensor,verdict,f_mean,nf_mean,f_std,nf_std,mean_shift_sigma,end_window_shift_sigma,end_amplifies,bulk_ks_stat,bulk_ks_pval,bulk_significant,end_ks_stat,end_ks_pval,end_significant
+G4,g4r26_7_cols,g4r25_7_cols,SlurrySPMMagFlow,SPM,〰  MARGINAL,59.2509,60.0594,5.5938,3.6702,0.1745,1.7583,True,0.3762,0.0,True,0.9919,0.0,True

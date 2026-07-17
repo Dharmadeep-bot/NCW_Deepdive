@@ -1,0 +1,2 @@
+gasifier,f_file,nf_file,keyword,sensor,verdict,f_mean,nf_mean,f_std,nf_std,mean_shift_sigma,end_window_shift_sigma,end_amplifies,bulk_ks_stat,bulk_ks_pval,bulk_significant,end_ks_stat,end_ks_pval,end_significant
+G1,g1r20_7_cols,g1r34_7_cols,SlurrySPMMagFlow,SPM,✅ STRONG SIGNAL,54.1327,62.2482,0.7329,1.2021,8.3881,8.4892,True,0.9956,0.0,True,1.0,0.0,True

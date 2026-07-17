@@ -1,0 +1,8 @@
+gasifier,f_file,nf_file,keyword,sensor,verdict,f_mean,nf_mean,f_std,nf_std,mean_shift_sigma,end_window_shift_sigma,end_amplifies,bulk_ks_stat,bulk_ks_pval,bulk_significant,end_ks_stat,end_ks_pval,end_significant
+G1,g1r20_7_cols,g1r27_7_cols,SlurryPDI,SlurryPDI,⚠  WEAK SIGNAL,9.7951,12.4844,0.255,1.4252,3.2011,2.8324,False,0.9032,0.0,True,0.998,0.0,True
+G1,g1r20_7_cols,g1r27_7_cols,OxygenPDI,OxygenPDI,⚠  WEAK SIGNAL,11.3416,14.4833,0.2574,1.6714,3.2578,2.7671,False,0.9027,0.0,True,0.998,0.0,True
+G1,g1r20_7_cols,g1r27_7_cols,SlurrySPMMagFlow,SlurryFlow,⚠  WEAK SIGNAL,54.1796,59.8734,0.129,4.3404,2.548,1.1568,False,0.8491,0.0,True,0.6513,0.0,True
+G1,g1r20_7_cols,g1r27_7_cols,1ststagetemperature,Temperature,〰  MARGINAL,1486.9346,1487.43,12.0486,7.236,0.0514,0.0018,False,0.1083,0.0,True,0.0869,0.0,True
+G1,g1r20_7_cols,g1r27_7_cols,Slurrypressure,SlurryPressure,⚠  WEAK SIGNAL,58.2623,61.6426,0.2981,1.5314,3.6955,2.8418,False,0.9046,0.0,True,0.9979,0.0,True
+G1,g1r20_7_cols,g1r27_7_cols,OxygenFlowtoMixers,OxygenFlow,⚠  WEAK SIGNAL,53771.7175,59059.6286,422.9824,3824.0792,2.4902,1.5052,False,0.8487,0.0,True,0.8921,0.0,True
+G1,g1r20_7_cols,g1r27_7_cols,OxygenControlvalveSPPV,OxygenSetpoint,⚠  WEAK SIGNAL,53780.9613,59065.941,414.7797,3822.6096,2.4945,1.5029,False,0.8495,0.0,True,0.9111,0.0,True

@@ -1,0 +1,11 @@
+# Ignore venv
+venv/
+
+# Ignore top-level Data folder
+Data/
+
+# Ignore Datasets folders inside both v1 and v2 versions
+NF_vs_F_v1*/F_Datasets/
+NF_vs_F_v1*/NF_Datasets/
+NF_vs_F_v2*/F_Datasets/
+NF_vs_F_v2*/NF_Datasets/

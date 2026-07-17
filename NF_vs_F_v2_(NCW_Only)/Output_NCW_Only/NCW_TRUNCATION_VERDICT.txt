@@ -1,0 +1,18 @@
+FINAL VERDICT — NCW Failure vs Non-Failure Truncation Check
+=================================================================
+Generated : 2026-07-17 18:02
+
+Sensor              Sig/Pairs  Avg shift  Avg end shift   Avg KS_p   Verdict
+-------------------------------------------------------------------------------------
+Temp_B             4/       4      3.676σ          3.215σ     0.0000   ✅ CONSISTENT SIGNAL
+Temp_A             4/       4      2.454σ          1.785σ     0.0000   ✅ CONSISTENT SIGNAL
+SPM                4/       4      0.678σ          1.036σ     0.0000   ⚠  PARTIAL SIGNAL
+Flow_B             4/       4      0.416σ          1.367σ     0.0000   〰  MARGINAL
+Flow_A             4/       4      0.381σ          0.613σ     0.0000   〰  MARGINAL
+
+═════════════════════════════════════════════════════════════════
+CONCLUSION:
+═════════════════════════════════════════════════════════════════
+✅ NCW SIGNALS DETECTED.
+   The NCW flow and temperature behavior in Failure runs is mathematically
+   distinct from Non-Failure runs. The data captures the failure event.
